@@ -18,6 +18,8 @@ I believe in clean code, continuous learning, and making complex systems easy to
 
 ## Stack I actually enjoy working with
 
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0A0A0A?style=for-the-badge&logo=cyberdefenders&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
@@ -41,8 +43,6 @@ I am also actively practicing my English, bridging the gap between comfortable t
 
 ---
 
----
-
 # Olá, eu sou o Geovane 👋
 
 🇺🇸 [Read in English](#hi-im-geovane-)
@@ -63,6 +63,8 @@ Acredito em código limpo, aprendizado contínuo e em tornar sistemas complexos 
 
 ## Stack que gosto de trabalhar
 
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0A0A0A?style=for-the-badge&logo=cyberdefenders&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
